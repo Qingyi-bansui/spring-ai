@@ -1,4 +1,4 @@
-package com.jimmy.demo;
+package com.jimmy;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

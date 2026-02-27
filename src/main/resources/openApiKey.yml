@@ -1,0 +1,8 @@
+spring:
+  ai:
+    openai:
+      api-key: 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
+      base-url: https://openrouter.ai/api/v1/chat/completions
+      chat:
+        options:
+          model: z-ai/glm-4.5-air:free

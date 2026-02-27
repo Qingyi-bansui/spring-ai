@@ -1,0 +1,13 @@
+spring:
+  config:
+    activate:
+      on-profile: local
+    import: classpath:openApiKey.yml
+
+server:
+  port: 8089
+  servlet:
+    encoding:
+      enabled: true
+      force: true
+      charset: UTF-8

@@ -1,3 +1,23 @@
 spring:
+  profiles:
+    active: local
   application:
     name: spring-ai-demo
+
+# 查看交互日志
+logging:
+  level:
+    org:
+      springframework:
+        web:
+          client: DEBUG
+        ai:
+          chat:
+            client:
+              advisor: DEBUG
+
+# 企微智能机器人配置
+wework:
+  corpId: wwa279effcdad19d7b
+  token: 2oKC2MLME9dGNYjqSn
+  encodingAesKey: 3wjFQBhYN1zGkKoXNCXKmWzsin77jLhgK5kNPYhTKPo
