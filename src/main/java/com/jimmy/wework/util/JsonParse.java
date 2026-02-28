@@ -35,12 +35,8 @@ class JsonParse {
 
 			JSONObject json = new JSONObject(jsontext);    
         	String encrypt_msg = json.getString("encrypt");
-			String tousername  = json.getString("tousername");
-			String agentid     = json.getString("agentid");
 
-			result[0] = tousername;
 			result[1] = encrypt_msg;
-			result[2] = agentid;
 			return result;
 		} catch (Exception e) {
 			e.printStackTrace();

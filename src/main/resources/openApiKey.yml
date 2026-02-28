@@ -1,7 +1,7 @@
 spring:
   ai:
     openai:
-      api-key: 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
+      api-key: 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
       base-url: https://openrouter.ai/api/v1/chat/completions
       chat:
         options:

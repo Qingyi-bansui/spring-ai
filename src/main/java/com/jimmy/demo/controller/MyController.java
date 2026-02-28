@@ -1,6 +1,9 @@
 package com.jimmy.demo.controller;
 
+import com.jimmy.demo.example.ChatClientExample;
+import jakarta.annotation.Resource;
 import org.springframework.ai.chat.client.ChatClient;
+import org.springframework.boot.CommandLineRunner;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
 
@@ -17,6 +20,9 @@ public class MyController {
     public MyController(ChatClient chatClient) {
         this.chatClient = chatClient;
     }
+
+    @Resource
+    private ChatClientExample chatClientExample;
 
     @GetMapping("/ai")
     public String generation(String userInput) {
